@@ -1,0 +1,41 @@
+cluster,label,count
+0,iOS,176
+0,PHP,152
+0,JavaScript,151
+0,Ruby,144
+0,Node.js,143
+1,Artist,136
+1,Design,116
+1,Unity,104
+1,C++,8
+1,Other,7
+2,Lead Generation,143
+2,Sales,124
+2,Marketing,8
+2,Other,6
+2,Project Manager,1
+3,Data Engineer,149
+3,DevOps,141
+3,SQL,139
+3,Data Science,131
+3,Sysadmin,129
+4,Recruiter,166
+4,Product Manager,151
+4,HR,138
+4,Project Manager,135
+4,Business Analyst,128
+5,C++,5
+5,DevOps,3
+5,Android,3
+5,QA,3
+5,Security,2
+6,QA Automation,144
+6,QA,136
+6,Lead,4
+6,Business Analyst,2
+6,.NET,2
+7,SEO,110
+7,Marketing,107
+7,Technical Writing,55
+7,Other,7
+7,Lead Generation,4

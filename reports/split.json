@@ -1,0 +1,20 @@
+{
+  "train_rows": 56,
+  "test_rows": 22,
+  "company_overlap": 0,
+  "train_classes": {
+    "programming": 19,
+    "marketing": 12,
+    "sales": 12,
+    "other": 8,
+    "customer support": 5
+  },
+  "test_classes": {
+    "sales": 6,
+    "marketing": 5,
+    "programming": 5,
+    "other": 4,
+    "customer support": 2
+  },
+  "seed": 42
+}

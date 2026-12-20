@@ -1,0 +1,16 @@
+{
+  "selected_model": "svm_bigrams",
+  "test_macro_f1": 0.7832043725676153,
+  "test_accuracy": 0.7848684210526315,
+  "company_bootstrap_95_interval": [
+    0.7707725403846305,
+    0.798137381530761
+  ],
+  "dev_rows": 18074,
+  "test_rows": 4560,
+  "company_overlap": 0,
+  "fingerprint_overlap": 0,
+  "python": "3.11.9",
+  "sklearn": "1.9.1",
+  "selection": "3-fold company-disjoint CV on dev only; holdout seed 2026"
+}

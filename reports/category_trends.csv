@@ -1,0 +1,180 @@
+year,label,vacancies
+2019,.NET,3
+2019,Android,7
+2019,Business Analyst,8
+2019,C++,3
+2019,Data Science,2
+2019,Design,3
+2019,DevOps,2
+2019,Golang,1
+2019,HR,6
+2019,Java,7
+2019,JavaScript,3
+2019,Lead,3
+2019,Marketing,6
+2019,Node.js,3
+2019,Other,4
+2019,PHP,6
+2019,Product Manager,2
+2019,Project Manager,2
+2019,Python,4
+2019,QA,7
+2019,QA Automation,5
+2019,Ruby,7
+2019,SQL,7
+2019,Sales,2
+2019,Scala,5
+2019,Security,2
+2019,Support,6
+2019,Sysadmin,9
+2019,Unity,1
+2019,iOS,4
+2020,.NET,122
+2020,Android,116
+2020,Business Analyst,81
+2020,C++,112
+2020,Data Science,143
+2020,Design,97
+2020,DevOps,89
+2020,Golang,76
+2020,HR,82
+2020,Java,96
+2020,JavaScript,121
+2020,Lead,111
+2020,Marketing,91
+2020,Node.js,95
+2020,Other,59
+2020,PHP,119
+2020,Product Manager,103
+2020,Project Manager,105
+2020,Python,120
+2020,QA,128
+2020,QA Automation,110
+2020,Ruby,114
+2020,SQL,166
+2020,Sales,100
+2020,Scala,102
+2020,Security,72
+2020,Support,96
+2020,Sysadmin,159
+2020,Unity,118
+2020,iOS,139
+2021,.NET,210
+2021,Android,244
+2021,Artist,41
+2021,Business Analyst,226
+2021,C++,170
+2021,Data Analyst,39
+2021,Data Engineer,49
+2021,Data Science,274
+2021,Design,203
+2021,DevOps,207
+2021,Flutter,1
+2021,Golang,179
+2021,HR,323
+2021,Java,245
+2021,JavaScript,212
+2021,Lead,215
+2021,Lead Generation,21
+2021,Marketing,194
+2021,Node.js,181
+2021,Other,197
+2021,PHP,198
+2021,Product Manager,183
+2021,Project Manager,233
+2021,Python,199
+2021,QA,232
+2021,QA Automation,227
+2021,Ruby,210
+2021,SEO,15
+2021,SQL,251
+2021,Sales,166
+2021,Scala,193
+2021,Security,162
+2021,Support,200
+2021,Sysadmin,202
+2021,Technical Writing,15
+2021,Unity,170
+2021,iOS,202
+2022,.NET,188
+2022,Android,185
+2022,Artist,312
+2022,Business Analyst,204
+2022,C++,226
+2022,Data Analyst,341
+2022,Data Engineer,368
+2022,Data Science,118
+2022,Design,193
+2022,DevOps,205
+2022,Flutter,227
+2022,Golang,247
+2022,HR,144
+2022,Java,181
+2022,JavaScript,198
+2022,Lead,193
+2022,Lead Generation,299
+2022,Marketing,163
+2022,Node.js,220
+2022,Other,183
+2022,PHP,165
+2022,Product Manager,194
+2022,Project Manager,187
+2022,Python,185
+2022,QA,170
+2022,QA Automation,181
+2022,Recruiter,357
+2022,Ruby,217
+2022,Rust,92
+2022,SEO,221
+2022,SQL,120
+2022,Sales,180
+2022,Salesforce,66
+2022,Scala,147
+2022,Scrum Master,167
+2022,Security,224
+2022,Support,171
+2022,Sysadmin,153
+2022,Technical Writing,255
+2022,Unity,224
+2022,iOS,184
+2023,.NET,77
+2023,Android,48
+2023,Artist,201
+2023,Business Analyst,81
+2023,C++,89
+2023,Data Analyst,220
+2023,Data Engineer,183
+2023,Data Science,63
+2023,Design,104
+2023,DevOps,97
+2023,Flutter,164
+2023,Golang,97
+2023,HR,45
+2023,Java,71
+2023,JavaScript,66
+2023,Lead,78
+2023,Lead Generation,280
+2023,Marketing,146
+2023,Node.js,101
+2023,Other,157
+2023,PHP,112
+2023,Product Manager,118
+2023,Project Manager,73
+2023,Python,92
+2023,QA,63
+2023,QA Automation,77
+2023,Recruiter,243
+2023,Ruby,52
+2023,Rust,59
+2023,SEO,187
+2023,SQL,56
+2023,Sales,152
+2023,Salesforce,99
+2023,Scala,45
+2023,Scrum Master,64
+2023,Security,140
+2023,Support,127
+2023,Sysadmin,77
+2023,Technical Writing,156
+2023,Unity,87
+2023,iOS,71
